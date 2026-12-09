@@ -1,12 +1,10 @@
-#!/usr/bin/env python3
-"""Entry ETH Tomorrow: tulis call terpilih ke /output/entry.txt."""
-
 from pathlib import Path
 
 ENTRY = (
-    "Short ETH to $1,368 on Dec 10: Farside's print for the Dec 9 "
-    "session will extend the spot Ether ETF outflow streak and pull "
-    "ETH through the $1,400 shelf; invalid above $1,465.98."
+    "Long ETH to $1,466.21 by Dec 10: $1,400 held at lows $1,405.52 and "
+    "$1,401.40, and the 03:00Z dip recovered to $1,435.51, setting up a "
+    "dovish FOMC dot plot at 19:00Z on Dec 9 to reclaim the Dec 8 high. "
+    "Wrong below $1,401.40."
 )
 
 
